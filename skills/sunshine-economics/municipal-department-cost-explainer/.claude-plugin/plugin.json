@@ -1,0 +1,8 @@
+{
+  "name": "sunshine-economics-municipal-department-cost-explainer",
+  "description": "Reconciles documented budgeted costs and funding of one municipal department for one fiscal year from supplied public budget documents. Use for questions about a department's headline appropriation, costs in other funds, internal charges, reimbursements, or differences between tables. Produces a cited reconciliation and plain-language draft with evidence gaps; does not certify full cost or recommend spending cuts. Can render an optional offline interactive evidence explorer from reviewed structured data.",
+  "version": "1.1.0",
+  "author": {
+    "name": "Jennifer Schoeneck, CEcD - Sunshine Economics"
+  }
+}
