@@ -35,6 +35,7 @@ metadata:
   civic.maintainer: "Jennifer Schoeneck, CEcD - Sunshine Economics"
   civic.affiliation: vendor
   civic.deployment: none
+  civic.localization: generalized
 ---
 
 # Follow the Money: Municipal Department Cost & Funding Explainer
