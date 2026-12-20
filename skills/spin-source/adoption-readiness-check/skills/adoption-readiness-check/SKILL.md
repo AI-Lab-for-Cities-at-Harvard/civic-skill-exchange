@@ -22,15 +22,17 @@ metadata:
   civic.data-sensitivity: pii
   civic.human-review: advisory-only
   civic.use-when: >
-    A city, government agency or other public organization has bought a system and is a few weeks
-    from launching it to staff. The person leading the rollout wants to know
-    what is still missing before launch, and who has to close each gap.
+    A city, government agency or other public organization has bought a
+    system and is a few weeks from launching it to staff. The person leading
+    the rollout wants to know what is still missing before launch, and who has
+    to close each gap.
   civic.avoid-when: >
     Not for deciding what to buy or whether to buy. It starts after the
     purchase. It checks a rollout plan against ten fixed conditions. It does
-    not test whether the plan will work in practice. It cannot tell whether a senior sponsor's backing is real, only
-    whether a named person has committed to something visible. Not for
-    documents that contain personnel records or performance reviews.
+    not test whether the plan will work in practice. It cannot tell whether a
+    senior sponsor's backing is real, only whether a named person has
+    committed to something visible. Not for documents that contain personnel
+    records or performance reviews.
   civic.maintainer: "Dror Spindel"
   civic.affiliation: individual
   civic.deployment: none
@@ -41,8 +43,8 @@ metadata:
 A system can be bought, configured and switched on, and still not be used. A yes
 from the top is not enough. The people who live with the problem every day have
 to be in the room early, define what hurts, and help shape the rollout before
-launch. This skill checks whether that groundwork exists in writing
-before a public agency launches a system to its staff.
+launch. This skill checks whether that groundwork exists in writing before a
+public agency launches a system to its staff.
 
 It was written from the vendor's side of the table, over several public-sector
 rollouts. The first one stalled. The approach behind this checklist came out of
@@ -78,10 +80,10 @@ with an AI tool.
    yet, stop and say this skill starts after the purchase.
 
 2. **Collect the documents.** Ask for whatever exists, using the list in "What
-   to bring" above. Read all of them before asking
-   anything. If a file contains personnel records, performance reviews or
-   anything about a member of the public, stop and tell the user which file it
-   is, without quoting the sensitive part. Ask them to remove it and share the
+   to bring" above. Read all of them before asking anything. If a file
+   contains personnel records, performance reviews or anything about a member
+   of the public, stop and tell the user which file it is, without quoting the
+   sensitive part. Ask them to remove it and share the
    file again. Do not use that content in any finding, and never repeat it.
 
 3. **Check the entry condition.** Were the people who will use the system part
